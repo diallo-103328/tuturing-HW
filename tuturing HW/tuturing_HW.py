@@ -1,0 +1,13 @@
+print(8 + 5)
+print(20 - 7)
+print(6 * 4)
+print(8 / 2)
+print(7 / 2)
+print(9 - 12)
+print(2 + 3 * 4)
+print((2 + 3) * 4)
+print(6 - 2 * 3)
+print(20 / 4 * 2)
+print(10 - 2 - 3)
+print(0.5 + 0.25)
+
